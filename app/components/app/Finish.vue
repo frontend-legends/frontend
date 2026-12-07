@@ -48,6 +48,13 @@ async function handleBtn() {
 
     authStore.updateStoryProgress(storyId.value, newState);
 
+    if (newState) {
+      window.umami?.track("story-finish", {
+        chapter: route.params.chapter as string,
+        story: storyId.value,
+      });
+    }
+
     add({
       type: "positive",
       message: `Updated status: ${newState ? "finished" : "restarted"}`,

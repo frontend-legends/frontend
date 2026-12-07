@@ -544,8 +544,8 @@ const formattedCreatedAt = computed(() => {
           </ul>
         </div>
 
-        <!-- aitishka.com: the hero's little sibling -->
-        <HomeAitishka />
+        <!-- aitishka.com: the hero's little sibling — hidden until aitishka.com is ready -->
+        <!-- <HomeAitishka /> -->
       </aside>
     </div>
     <AppNotFound v-else />

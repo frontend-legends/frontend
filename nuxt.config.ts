@@ -77,6 +77,16 @@ export default defineNuxtConfig({
         { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" },
       ],
 
+      // Umami (self-hosted, cookieless); data-domains — не считать localhost и превью
+      script: [
+        {
+          src: "https://analytics.mixture.codes/script.js",
+          defer: true,
+          "data-website-id": "f762b028-3ebd-4b19-8a12-d5df6b6f80ba",
+          "data-domains": "frontend-legends.com",
+        },
+      ],
+
       noscript: [{ textContent: "JavaScript is required" }],
     },
   },
